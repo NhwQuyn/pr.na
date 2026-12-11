@@ -293,3 +293,14 @@ img { display: block; max-width: 100%; }
   .about-main-card { padding: 25px; }
   .music-modal { padding: 25px 20px; }
 }
+/* ABOUT PAGE REVEAL ANIMATION */
+.about-reveal {
+  opacity: 0;
+  transform: translateY(22px);
+  transition: opacity .65s ease, transform .65s ease;
+}
+
+.about-reveal.show {
+  opacity: 1;
+  transform: translateY(0);
+}
