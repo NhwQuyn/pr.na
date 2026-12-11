@@ -1,1 +1,352 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080713">
+  <meta name="description" content="Personal Portfolio - Nguyen Le Thanh Loc">
+  <title>Nguyen Le Thanh Loc | Portfolio</title>
 
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/script.js" defer></script>
+</head>
+
+<body>
+  <div class="page-loader" id="pageLoader">
+    <div class="loader-logo">NL.</div>
+    <div class="loader-line"></div>
+  </div>
+
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+
+  <header class="topbar">
+    <a href="#home" class="brand">NL<span>.</span></a>
+
+    <nav class="desktop-nav" aria-label="Main navigation">
+      <a href="#home" class="nav-link active">Home</a>
+      <a href="#about" class="nav-link">About</a>
+      <a href="#skills" class="nav-link">Skills</a>
+      <a href="#projects" class="nav-link">Projects</a>
+      <a href="#gallery" class="nav-link">Gallery</a>
+      <a href="#contact" class="nav-link">Contact</a>
+    </nav>
+
+    <div class="top-actions">
+      <button class="icon-button" id="searchToggle" aria-label="Open search">
+        <i class="fa-solid fa-magnifying-glass"></i>
+      </button>
+      <button class="icon-button" id="themeToggle" aria-label="Change theme">
+        <i class="fa-regular fa-sun"></i>
+      </button>
+      <button class="icon-button" id="settingsToggle" aria-label="Music settings">
+        <i class="fa-solid fa-gear"></i>
+      </button>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <div class="search-panel" id="searchPanel">
+    <div class="search-inner">
+      <i class="fa-solid fa-magnifying-glass"></i>
+      <input type="search" id="siteSearch" placeholder="Tìm kiếm nội dung...">
+      <button id="closeSearch" aria-label="Close search"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+    <p>Nhập từ khóa để tìm trong trang.</p>
+  </div>
+
+  <aside class="mobile-nav" id="mobileNav">
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#contact">Contact</a>
+  </aside>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero section" id="home">
+      <div class="hero-content reveal">
+        <div class="eyebrow"><span class="status-dot"></span> PERSONAL PORTFOLIO</div>
+        <p class="hero-kicker">WELCOME TO MY DIGITAL SPACE</p>
+        <h1>Nguyen Le<br><span>Thanh Loc.</span></h1>
+        <p class="hero-description">
+          Xin chào! Tôi là người yêu thích công nghệ, thiết kế website
+          và khám phá những ý tưởng sáng tạo trong thế giới số.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="#projects" class="button button-primary">
+            Explore My Work <i class="fa-solid fa-arrow-right"></i>
+          </a>
+          <a href="assets/about.html" target="_blank" rel="noopener noreferrer" class="button button-outline">
+            Learn More <i class="fa-solid fa-arrow-up-right-from-square"></i>
+          </a>
+        </div>
+
+        <div class="hero-meta">
+          <span><i class="fa-solid fa-location-dot"></i> TP. Huế, Việt Nam</span>
+          <span><i class="fa-solid fa-code"></i> Website & Technology</span>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal">
+        <div class="image-orbit orbit-one"></div>
+        <div class="image-orbit orbit-two"></div>
+        <div class="hero-image-wrap">
+          <img src="https://cdn.upanhlaylink.com/i/sooqdfiN.jpeg"
+               alt="Ảnh đại diện Nguyen Le Thanh Loc">
+        </div>
+        <div class="floating-card floating-top">
+          <i class="fa-solid fa-wand-magic-sparkles"></i>
+          <span>Creative Mind</span>
+        </div>
+        <div class="floating-card floating-bottom">
+          <i class="fa-solid fa-laptop-code"></i>
+          <span>Always Learning</span>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-indicator">
+        <span>SCROLL TO EXPLORE</span>
+        <i class="fa-solid fa-arrow-down"></i>
+      </a>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section content-section" id="about">
+      <div class="section-heading reveal">
+        <span class="section-index">01 / INTRODUCTION</span>
+        <h2>A Little <span>About Me</span></h2>
+        <p>Đôi nét về con người, sở thích và hành trình khám phá của tôi.</p>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-card about-main-card reveal">
+          <div class="card-icon"><i class="fa-regular fa-user"></i></div>
+          <span class="card-label">WHO I AM</span>
+          <h3>Curious. Creative.<br>Constantly Growing.</h3>
+          <p>
+            Tôi quan tâm đến công nghệ thông tin, phát triển website,
+            thiết kế giao diện và những xu hướng công nghệ mới.
+            Tôi luôn muốn học hỏi, thử nghiệm và phát triển bản thân
+            qua từng trải nghiệm.
+          </p>
+          <a href="assets/about.html" target="_blank" rel="noopener noreferrer" class="text-link">
+            Discover my story <i class="fa-solid fa-arrow-right"></i>
+          </a>
+        </div>
+
+        <div class="about-side">
+          <div class="info-card reveal">
+            <i class="fa-solid fa-location-dot"></i>
+            <div><small>LOCATION</small><strong>Huế, Việt Nam</strong></div>
+          </div>
+          <div class="info-card reveal">
+            <i class="fa-solid fa-laptop-code"></i>
+            <div><small>MAIN INTEREST</small><strong>Information Technology</strong></div>
+          </div>
+          <div class="info-card reveal">
+            <i class="fa-regular fa-lightbulb"></i>
+            <div><small>PERSONALITY</small><strong>Curious & Creative</strong></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section content-section" id="skills">
+      <div class="section-heading reveal">
+        <span class="section-index">02 / WHAT I EXPLORE</span>
+        <h2>Interests & <span>Skills</span></h2>
+        <p>Những lĩnh vực tôi đang tìm hiểu và từng bước phát triển.</p>
+      </div>
+
+      <div class="skills-grid">
+        <article class="skill-card reveal">
+          <i class="fa-brands fa-html5"></i>
+          <h3>HTML & CSS</h3>
+          <p>Xây dựng cấu trúc và giao diện website.</p>
+        </article>
+        <article class="skill-card reveal">
+          <i class="fa-brands fa-js"></i>
+          <h3>JavaScript</h3>
+          <p>Tìm hiểu tương tác và chức năng website.</p>
+        </article>
+        <article class="skill-card reveal">
+          <i class="fa-solid fa-pen-ruler"></i>
+          <h3>UI Design</h3>
+          <p>Quan tâm đến trải nghiệm và thiết kế giao diện.</p>
+        </article>
+        <article class="skill-card reveal">
+          <i class="fa-solid fa-code"></i>
+          <h3>Programming</h3>
+          <p>Khám phá tư duy lập trình và giải quyết vấn đề.</p>
+        </article>
+        <article class="skill-card reveal">
+          <i class="fa-solid fa-brain"></i>
+          <h3>Artificial Intelligence</h3>
+          <p>Tìm hiểu các ứng dụng của trí tuệ nhân tạo.</p>
+        </article>
+        <article class="skill-card reveal">
+          <i class="fa-solid fa-palette"></i>
+          <h3>Digital Creativity</h3>
+          <p>Thử nghiệm ý tưởng và sản phẩm kỹ thuật số.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section content-section" id="projects">
+      <div class="section-heading reveal">
+        <span class="section-index">03 / SELECTED WORK</span>
+        <h2>My <span>Projects</span></h2>
+        <p>Một số hướng dự án cá nhân tôi muốn xây dựng và phát triển.</p>
+      </div>
+
+      <div class="projects-grid">
+        <article class="project-card reveal">
+          <div class="project-visual project-visual-one">
+            <i class="fa-solid fa-window-maximize"></i>
+            <span>01</span>
+          </div>
+          <div class="project-info">
+            <span class="project-type">WEB DESIGN</span>
+            <h3>Personal Website</h3>
+            <p>Không gian cá nhân để giới thiệu bản thân và những điều tôi quan tâm.</p>
+            <a href="assets/about.html" target="_blank" rel="noopener noreferrer">View details <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-visual project-visual-two">
+            <i class="fa-solid fa-layer-group"></i>
+            <span>02</span>
+          </div>
+          <div class="project-info">
+            <span class="project-type">UI / UX</span>
+            <h3>Interface Exploration</h3>
+            <p>Thử nghiệm bố cục, màu sắc và trải nghiệm người dùng.</p>
+            <a href="#contact">Discuss ideas <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-visual project-visual-three">
+            <i class="fa-solid fa-lightbulb"></i>
+            <span>03</span>
+          </div>
+          <div class="project-info">
+            <span class="project-type">EXPERIMENT</span>
+            <h3>Digital Ideas</h3>
+            <p>Những thử nghiệm nhỏ để học hỏi và khám phá công nghệ.</p>
+            <a href="#contact">Explore more <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section class="section content-section" id="gallery">
+      <div class="section-heading reveal">
+        <span class="section-index">04 / VISUAL SPACE</span>
+        <h2>My <span>Gallery</span></h2>
+        <p>Một góc hình ảnh trong không gian cá nhân.</p>
+      </div>
+
+      <div class="gallery-grid">
+        <div class="gallery-item gallery-large reveal">
+          <img src="https://cdn.upanhlaylink.com/i/sooqdfiN.jpeg" alt="Personal portrait">
+          <span>PERSONAL MOMENT</span>
+        </div>
+        <div class="gallery-item reveal">
+          <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=900&q=85" alt="Workspace">
+          <span>CREATIVE WORKSPACE</span>
+        </div>
+        <div class="gallery-item reveal">
+          <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=85" alt="Technology">
+          <span>DIGITAL WORLD</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section content-section" id="contact">
+      <div class="contact-panel reveal">
+        <span class="section-index">05 / GET IN TOUCH</span>
+        <h2>Let's Start a <span>Conversation.</span></h2>
+        <p>Nếu bạn muốn trao đổi, chia sẻ ý tưởng hoặc kết nối, hãy liên hệ với tôi.</p>
+
+        <div class="contact-links">
+          <a href="mailto:iw.nguyenlethanhloc@gmail.com">
+            <i class="fa-regular fa-envelope"></i>
+            <span>Email</span>
+            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+          </a>
+          <a href="https://t.me/reisenauerjenna" target="_blank" rel="noopener noreferrer">
+            <i class="fa-brands fa-telegram"></i>
+            <span>Telegram</span>
+            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a href="#home" class="brand">NL<span>.</span></a>
+    <p>© <span id="currentYear"></span> Nguyen Le Thanh Loc. All rights reserved.</p>
+    <a href="#home" class="back-top">BACK TO TOP <i class="fa-solid fa-arrow-up"></i></a>
+  </footer>
+
+  <!-- MUSIC SETTINGS -->
+  <div class="modal-overlay" id="musicModal" aria-hidden="true">
+    <div class="music-modal" role="dialog" aria-modal="true" aria-labelledby="musicTitle">
+      <button class="modal-close" id="closeMusic" aria-label="Close music settings">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+      <span class="section-index">PERSONAL SETTINGS</span>
+      <h2 id="musicTitle">Music <span>Settings</span></h2>
+      <p class="modal-description">Danh sách nhạc cá nhân của bạn.</p>
+
+      <div class="now-playing">
+        <div class="music-art"><i class="fa-solid fa-music"></i></div>
+        <div>
+          <small>NOW PLAYING</small>
+          <strong id="trackName">Track 01</strong>
+          <span id="trackStatus">Đang tạm dừng</span>
+        </div>
+      </div>
+
+      <audio id="audioPlayer" preload="none"></audio>
+
+      <div class="playlist" id="playlist">
+        <button class="track active" data-track="0">
+          <span>01</span><span>Track 01</span><i class="fa-solid fa-play"></i>
+        </button>
+        <button class="track" data-track="1">
+          <span>02</span><span>Track 02</span><i class="fa-solid fa-play"></i>
+        </button>
+      </div>
+
+      <div class="music-controls">
+        <button id="previousTrack" aria-label="Previous track"><i class="fa-solid fa-backward-step"></i></button>
+        <button id="playPause" class="play-button" aria-label="Play or pause"><i class="fa-solid fa-play"></i></button>
+        <button id="nextTrack" aria-label="Next track"><i class="fa-solid fa-forward-step"></i></button>
+      </div>
+      <label class="volume-label" for="volumeControl">VOLUME</label>
+      <input type="range" id="volumeControl" min="0" max="1" step="0.01" value="0.7">
+      <p class="music-note">Lưu ý: Trình duyệt có thể yêu cầu bạn nhấn Play trước khi phát nhạc.</p>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+</body>
+</html>
